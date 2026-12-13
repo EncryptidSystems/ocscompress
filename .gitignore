@@ -1,0 +1,7 @@
+# Training runs, checkpoints, embeddings, corpora, logs, and built binaries.
+# The gob models are published separately.
+/runs/
+/-resume/
+*.exe
+*.exe~
+**/.lake/
